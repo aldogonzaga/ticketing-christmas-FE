@@ -95,7 +95,7 @@ export const schedule = [
   ],
   [
     "(5 Menit)",
-    'Pujian Ending: "Hai Siarkan di Gunung"',
+    'Pujian Ending: "Selamat Hari Natal"',
     "Keterangan: WL",
   ],
   [
