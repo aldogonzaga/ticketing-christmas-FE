@@ -94,14 +94,14 @@ export const schedule = [
     "- Film Natal\n- Doorprize sesi-1 (2 buah)\n- Dance\n- Doorprize sesi-2 (1 Buah)\n- Persembahan Pujian dari kelas 10\n- Doorprize sesi-3/terakhir (2 buah)",
   ],
   [
-    "(5 Menit)",
-    'Pujian Ending: "Selamat Hari Natal"',
-    "Keterangan: WL",
-  ],
-  [
     "Berkat",
     "Doa Penutup dan Doa Berkat",
     "Keterangan: Bapak Yohannis",
+  ],
+  [
+    "(5 Menit)",
+    'Pujian Ending: "Selamat Hari Natal"',
+    "Keterangan: WL",
   ],
 ];
 
