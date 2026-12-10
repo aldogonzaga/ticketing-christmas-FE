@@ -439,6 +439,7 @@ export function SettingsPage() {
                   ["location", "Lokasi acara"],
                   ["tagline", "Tagline"],
                   ["contact", "Kontak panitia"],
+                  ["contact", "Kontak panitiaa"]
                 ] as const
               ).map(([key, label]) => (
                 <label className={`field ${key === "tagline" ? "full" : ""}`} key={key}>
