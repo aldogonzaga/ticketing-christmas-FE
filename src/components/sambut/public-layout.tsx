@@ -32,7 +32,9 @@ export function PublicLayout({ children }: { children: ReactNode }) {
   // Nomor cadangan langsung jika data.settings.contact kosong
   const fallbackContact = "+62812-9253-9590";
   const contactNumber = data?.settings?.contact || fallbackContact;
+  const contactNumber2 = data?.settings?.contact2 || fallbackContact;
   const formattedWaNumber = contactNumber.replace(/^0/, "62").replace(/\D/g, "");
+  const formattedWaNumber2 = contactNumber2.replace(/^0/, "62").replace(/\D/g, "");
   const searchStr = useRouterState({ select: (state) => state.location.searchStr });
   const invitationCode = new URLSearchParams(searchStr).get("undangan");
   const invitation = invitationCode
@@ -168,6 +170,15 @@ export function PublicLayout({ children }: { children: ReactNode }) {
             >
               {contactNumber}
             </a>
+
+            <a
+              href={`https://wa.me/${formattedWaNumber2}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {contactNumber2}
+            </a>
+            
           </div>
         </div>
         <div className="page-width footer-bottom">

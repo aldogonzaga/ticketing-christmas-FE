@@ -43,7 +43,7 @@ export function LoginPage() {
     setLoading(true);
     try {
       await loginApi(username, password);
-    } catch {}
+    } catch { }
     login();
     await navigate({ to: "/admin/dashboard" });
   }
@@ -64,7 +64,7 @@ export function LoginPage() {
         <form className="login-form" onSubmit={submit}>
           <div className="login-form-heading">
             <Brand compact />
-           
+
           </div>
           <div className="login-fields">
             <label className="field">
@@ -439,7 +439,7 @@ export function SettingsPage() {
                   ["location", "Lokasi acara"],
                   ["tagline", "Tagline"],
                   ["contact", "Kontak panitia"],
-                  ["contact", "Kontak panitiaa"]
+                  ["contact2", "Kontak panitia2"]
                 ] as const
               ).map(([key, label]) => (
                 <label className={`field ${key === "tagline" ? "full" : ""}`} key={key}>
@@ -452,10 +452,13 @@ export function SettingsPage() {
                       key === "location"
                         ? "Nama gedung / alamat"
                         : key === "contact"
-                          ? "Nomor WhatsApp panitia"
-                          : ""
+                          ? "Nomor WhatsApp panitia 1"
+                          : key === "contact2"
+                            ? "Nomor WhatsApp panitia 2 (opsional)"
+                            : ""
                     }
-                    onChange={(e) => setDraft({ ...draft, [key]: e.target.value })}
+                    onChange={(e) => setDraft((prev) => ({ ...prev, [key]: e.target.value }))}
+
                   />
                 </label>
               ))}
@@ -579,6 +582,7 @@ export function SettingsPage() {
                   location: "",
                   tagline: "Merajut Kasih, Berbagi Damai & Sukacita Natal",
                   contact: "",
+                  contact2: "",
                   groupPhoto: "",
                 });
                 setConfirm(false);

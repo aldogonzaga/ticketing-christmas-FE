@@ -49,6 +49,7 @@ export type Settings = {
   location: string;
   tagline: string;
   contact: string;
+  contact2: string;
   groupPhoto: string;
 };
 export type Activity = { text: string; time: string };
@@ -104,6 +105,7 @@ export function blankData(): Data {
       location: "",
       tagline: "Merajut Kasih, Berbagi Damai & Sukacita Natal",
       contact: "",
+      contact2: "",
       groupPhoto: "",
     },
     activities: [],
