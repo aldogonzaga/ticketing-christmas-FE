@@ -133,7 +133,7 @@ function Countdown() {
             className="hover:underline text-inherit inline-flex items-center gap-1"
             title="Simpan Jam Acara ke Kalender"
           >
-            13.00 - 15.00 WIB <CalendarPlus size={14} />
+            14.00 - 16.00 WIB <CalendarPlus size={14} />
           </a>
         </div>
       </div>
@@ -351,7 +351,7 @@ export function HomePage() {
                 <div className="fact-note">
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-                      data.settings.location || "Grand Ballroom"
+                      data.settings.location || "SMK Metland Cibitung"
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
