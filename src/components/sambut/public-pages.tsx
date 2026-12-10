@@ -950,7 +950,7 @@ export function GoldenTicket({
           <strong>
             {data.settings.date
               ? eventDate(data.settings.date)
-              : "Sabtu, 12 Desember 2026 pukul 09.00 - 12.30 WIB"}
+              : "Sabtu, 12 Desember 2026 pukul 14.00 - 16.00 WIB"}
           </strong>
           <span>LOCATION · {data.settings.location || "Segera diumumkan"}</span>
           {data.settings.location && (
